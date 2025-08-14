@@ -1,2 +1,2 @@
 # tip calculator
-web site for calculation of tio
+web site for calculation of tip
